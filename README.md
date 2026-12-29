@@ -1,6 +1,12 @@
-# Radio-controlled vehicle and handheld remote
+# Radio-Controlled Vehicle · Remote and Receiver
 
 Two custom PCBs communicate over an nRF24L01 radio link. The handheld unit sends driving commands and drives an OLED display. A separate Arduino sketch receives commands on the vehicle.
+
+**Technology stack** · Arduino C++, nRF24L01, RF24, SPI, I²C, Adafruit GFX, SSD1306
+
+## How it works
+
+A change on the handheld controller becomes a radio message. The receiver interprets that message on the vehicle side. The two sketch folders mirror the two physical boards, so the display code stays with the remote.
 
 | Unit | Arduino sketch | Hardware files |
 | --- | --- | --- |
